@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FacebookLoginPage</title>
+<style>
+    *{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f4f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.container{
+    background:white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+box-shadow: 0 10px 25px rgba(0,0,0,0);
+border: #ccc;
+}
+.logo{
+    width: 60px;
+    height: 60px;
+    background-color:rgb(32, 157, 235);
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:20px auto;
+    border-radius: 50px;
+}
+form-group{
+    margin-bottom: 15px;
+}
+input,select{
+    width: 100%;
+    padding: 12px;
+    border-radius: 18px;
+    border: 2px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    background: rgb(0, 123, 255);
+    color: #f4f7fa;
+    border: blue;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-btn{
+    width: 100%;
+    padding: 12px;
+    border-radius: 18px;
+    margin:20px auto;
+    background: white;
+    color: rgb(0, 60, 255);
+    border: 2px solid;
+    cursor: pointer;
+}
+.forgot{
+text-align: center;
+font: bold;
+margin: 20px;
+font-size: 14px;
+}
+.meta{
+    text-align: center;
+    color: grey;
+}
+.login-btn:hover{
+    background: #2980b9;
+}
+
+</style>
+</head>
+<body>
+    <div class="container">
+<div>
+    <h1 class="logo">f</h1>
+    </div>
+    <form action="">
+        <div class="form-group">
+            <label for="Mobile number or email"></label>
+            <input type="text"id="Number or email"placeholder="Mobile number or email address"required>
+        </div>
+        <div class="form-group">
+            <label for="password"></label>
+            <input type="text"id="Password"placeholder="Password"required>
+        </div>
+        <button class="login-btn">Log in</button>
+    </form>
+
+<div class="forgot">
+    Forgotten Password?
+</div>
+    <button class="create-btn">Create new account</button>
+    <div class="meta">
+        Meta
+    </div>
+</body>
+</html>
